@@ -66,19 +66,23 @@ Each platform holds one robot as sold, with its public drivers, and is cloned in
 | [**openrosde-platform-reachy-mini**](https://github.com/openrosde/openrosde-platform-reachy-mini) | `reachy-mini-ros2`, in review   | Pollen Robotics Reachy Mini      | ROS 2 Lyrical               |
 | [**openrosde-platform-sciurus17**](https://github.com/openrosde/openrosde-platform-sciurus17)     | `sciurus17`                     | RT Sciurus17                     | ROS 1 Noetic                |
 | [**openrosde-platform-turtlebot3**](https://github.com/openrosde/openrosde-platform-turtlebot3)   | `turtlebot3`, `turtlebot3-ros2` | Robotis TurtleBot3 (Waffle Pi)   | ROS 1 Noetic, ROS 2 Lyrical |
-| [**openrosde-platform-ur5e**](https://github.com/openrosde/openrosde-platform-ur5e)               | `ur5e`                          | Universal Robots UR5e            | ROS 1 Noetic                |
+| [**openrosde-platform-ur5e**](https://github.com/openrosde/openrosde-platform-ur5e)               | `ur5e`, `ur5e-ros2` in review   | Universal Robots UR5e            | ROS 1 Noetic, ROS 2 Lyrical |
 
 The platforms in review need the branch of the core of the pull request [openrosde/openrosde#29](https://github.com/openrosde/openrosde/pull/29) until a release brings ROS 2 to them.
+
+> [!WARNING]
+> **On ROS 2, every platform has run in simulation only, and never on a real robot.**
+> The guide of each platform says what was tested, so read it before you start anything that reaches a real robot.
 
 ### Devices
 
 Each device holds one upstream driver of hardware anyone can buy, with every model that driver supports, and is activated by the setup of a robot.
 
-| Repository                                                                                | Hardware                                                                   |
-| ----------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
-| [**openrosde-device-onrobot**](https://github.com/openrosde/openrosde-device-onrobot)     | The OnRobot RG2 and RG6 grippers                                           |
-| [**openrosde-device-realsense**](https://github.com/openrosde/openrosde-device-realsense) | The RealSense cameras                                                      |
-| [**openrosde-device-spacenav**](https://github.com/openrosde/openrosde-device-spacenav)   | Every 3Dconnexion device that `spacenavd` supports, such as the SpaceMouse |
+| Repository                                                                                | Hardware                                                                   | ROS                                   |
+| ----------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- | ------------------------------------- |
+| [**openrosde-device-onrobot**](https://github.com/openrosde/openrosde-device-onrobot)     | The OnRobot RG2 and RG6 grippers                                           | ROS 1 Noetic, ROS 2 Lyrical in review |
+| [**openrosde-device-realsense**](https://github.com/openrosde/openrosde-device-realsense) | The RealSense cameras                                                      | ROS 1 Noetic, ROS 2 Lyrical in review |
+| [**openrosde-device-spacenav**](https://github.com/openrosde/openrosde-device-spacenav)   | Every 3Dconnexion device that `spacenavd` supports, such as the SpaceMouse | ROS 1 Noetic, ROS 2 Lyrical in review |
 
 ### Adapters
 
