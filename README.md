@@ -13,8 +13,9 @@ A repository that holds a file of the same name, such as its own `CONTRIBUTING.m
 | `CONTRIBUTING.md`                  | Default contributing guide, with the workflow that every repository shares        |
 | `SECURITY.md`                      | Security policy: how to report a vulnerability privately                          |
 | `SUPPORT.md`                       | Where to find help                                                                |
-| `.github/ISSUE_TEMPLATE/`          | Default issue forms for bug reports and feature requests, and their contact links |
-| `.github/pull_request_template.md` | Default pull request description: Summary, Changes, Testing, Related, Changelog   |
+| `.github/ISSUE_TEMPLATE/`          | Default issue description, with its contact links                                 |
+| `.github/MILESTONE_TEMPLATE.md`    | Description of a milestone, which GitHub offers in no form                        |
+| `.github/pull_request_template.md` | Default pull request description                                                  |
 
 ## ⚖️ License
 

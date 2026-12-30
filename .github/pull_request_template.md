@@ -1,29 +1,43 @@
 <!--
-Title: Conventional Commits, `type(scope): subject`, imperative and lowercase, with no trailing period, and with no scope in the core apart from `chore(release): vX.Y.Z`.
-Cover each section when relevant, and delete the sections that do not apply.
-Use backticks for code identifiers, and no semicolons, en dashes, or em dashes.
+Title the pull request as a Conventional Commit without a scope, such as `fix: open the tab of the tools on every platform`, and open it into `dev`.
+Keep the sections that apply, delete the others, and delete every comment before saving.
 -->
 
-## Summary
+## 📌 Summary
 
-<!-- One paragraph explaining what changes and why. -->
+<!--
+Say in one paragraph what changes and why, so that a person or an agent who reviews it understands the change before reading the diff.
+Example: The session now opens the tab `tools` on every platform, since a pane file with this window alone was skipped.
+-->
 
-## Changes
+## 🔧 Changes
 
-<!-- A bullet list of the notable file or behavior changes. -->
+<!--
+List the notable changes of files or of behavior, one per line, each one opening with a verb.
+Example: - Read every standard window in `scripts/load-session-panes.bash`.
+Example: - Add a test with a pane file that holds the window `tools` alone.
+-->
 
--
+## 🧪 Testing
 
-## Testing
+<!--
+List the commands that were run with their result, then what was verified by hand, and say plainly what was not tested, such as a real robot.
+Example: - `bash ./tests/run.bash` passes, the new test included.
+Example: - Opened the session of `turtlebot3-ros2` in simulation, and the tab `tools` is there.
+Example: - Not tested with a real robot.
+-->
 
-<!-- The commands run and the platforms verified. -->
+## 🔗 Related
 
--
+<!--
+List the issues that this pull request closes or refers to, one per line, as `Closes #N` and `Refs #N`.
+Example: Closes #12
+Example: Refs #8
+-->
 
-## Related
+## 📝 Changelog
 
-<!-- `Closes #N`, `Refs #N`, or `None`. -->
-
-## Changelog
-
-<!-- The `CHANGELOG.md` subsection (`Added`, `Changed`, `Deprecated`, `Removed`, `Fixed`, or `Security`) and the one-line entry being added, or `None` in a repository that keeps no `CHANGELOG.md`. -->
+<!--
+Give the subsection of `CHANGELOG.md` and the line added there, and leave this section out in a repository that keeps no `CHANGELOG.md`.
+Example: `### Fixed`, with the line `- The session opens the tab of the tools on every platform (#12).`
+-->
