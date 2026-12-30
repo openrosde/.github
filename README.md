@@ -8,8 +8,9 @@ A repository that holds a file of the same name, such as its own `CONTRIBUTING.m
 | Path                               | Contents                                                                          |
 | ---------------------------------- | --------------------------------------------------------------------------------- |
 | `profile/README.md`                | Profile shown on [https://github.com/openrosde](https://github.com/openrosde)     |
+| `AGENTS.md`                        | Rules of this repository, with the conventions that every repository shares       |
 | `CODE_OF_CONDUCT.md`               | Code of conduct, adapted from the Contributor Covenant 2.1                        |
-| `CONTRIBUTING.md`                  | Default contributing guide, which points to the guide of each repository          |
+| `CONTRIBUTING.md`                  | Default contributing guide, with the workflow that every repository shares        |
 | `SECURITY.md`                      | Security policy: how to report a vulnerability privately                          |
 | `SUPPORT.md`                       | Where to find help                                                                |
 | `.github/ISSUE_TEMPLATE/`          | Default issue forms for bug reports and feature requests, and their contact links |

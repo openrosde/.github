@@ -6,20 +6,87 @@ This guide applies to every repository of [https://github.com/openrosde](https:/
 ## 📖 Where to Start
 
 - Read the `CONTRIBUTING.md` of the repository you contribute to, which takes precedence over this file.
-- Read the contributing guide of the core, [https://github.com/openrosde/openrosde/blob/main/CONTRIBUTING.md](https://github.com/openrosde/openrosde/blob/main/CONTRIBUTING.md), which describes the workflow of the project and how to add a new robot platform.
+- Read the `AGENTS.md` of that repository, which holds its conventions, for people and AI agents alike.
+- Read the contributing guide of the core, [https://github.com/openrosde/openrosde/blob/dev/CONTRIBUTING.md](https://github.com/openrosde/openrosde/blob/dev/CONTRIBUTING.md), which also describes how the core is released and how to add a new robot platform.
 - Browse the documentation at [https://openrosde.org/](https://openrosde.org/), starting with [https://openrosde.org/docs/project/contributing](https://openrosde.org/docs/project/contributing).
 
-## 🤝 In Short
+## 🔄 Shared Workflow
 
-- Open an issue before starting non-trivial work, so the maintainers can give early feedback.
+<!-- shared-workflow:start -->
+
+This workflow is the same in every repository of OpenRoSDE.
+This copy is complete, and it goes with the Shared Conventions that the `AGENTS.md` of every repository carries, for people and AI agents alike.
+Its source is `CONTRIBUTING.md` of `openrosde/openrosde`, at https://github.com/openrosde/openrosde/blob/dev/CONTRIBUTING.md.
+The maintainers update every copy at once from that source, so propose a change there, and never edit a copy.
+Another section of this file, or the guide of a repository, can add to this workflow or name an exception, and then wins.
+
+### Branch Flow
+
+- `main` is the default branch, and holds the released or published state of a repository, such as the releases of the core or the website.
+- `dev` is the integration branch, where every change lands first.
+- `dev` and `main` are protected: a change reaches them only through a pull request, and nobody pushes to them directly, including the maintainers, whose accounts GitHub does not stop.
+- In the core, `dev` reaches `main` at a release, as Releases of its `CONTRIBUTING.md` describes.
+- In a repository that makes no versioned release, `dev` reaches `main` through a pull request that a maintainer asks for.
+- A branch for a change is short-lived and named `<type>/<description>` after the type of a [Conventional Commit](https://www.conventionalcommits.org/en/v1.0.0/), with a lowercase, hyphenated description that opens with an imperative verb, as [Conventional Branch](https://conventionalbranch.org/) does, such as `feat/add-extension-parts`, `fix/allow-anonymous-pull`, or `docs/update-readme`.
+- A release branch is named `release/vX.Y.Z`, the one name without a verb.
+- Start a branch from the latest `dev`, and open its pull request into `dev`.
+- A change that builds on another one still in review branches from it, and its pull request targets that branch until it is merged.
+
+### Commit Review
+
+- Write a commit message as a Conventional Commit, `type: subject` or `type(scope): subject`, with one of the types `feat`, `fix`, `docs`, `refactor`, `perf`, `test`, `build`, `ci`, `chore`, or `revert`, and an imperative, lowercase subject with no final period.
+- Keep one logical change per commit.
+- Review every change before committing it, and let an AI agent stage, commit, or push only after a person has reviewed the diff and approved it, or has asked for unattended work.
+- Close a commit written by an AI agent with a `Co-authored-by` trailer that names the agent and its model.
+- Review the pull request of unattended work as a diff that nobody has read yet.
+
+### Pull Requests
+
+- Open an issue before starting work that is not trivial, so that the maintainers can give early feedback.
+- Title a pull request as a Conventional Commit, such as `feat: add the setups of extensions`.
+- Describe a pull request with the sections below, leaving out those that do not apply:
+  1. Summary, one paragraph on what changes and why.
+  2. Changes, a list of the notable changes of files or behavior.
+  3. Testing, the commands run and the platforms verified.
+  4. Related, the issues it closes or refers to, as `Closes #N` and `Refs #N`, or `None`.
+  5. Changelog, the subsection of `CHANGELOG.md` and the line added there, or `None` in a repository that keeps no `CHANGELOG.md`.
+- Merge with a merge commit and no squash, so that the history of the branch lands on `dev`.
+- Delete the branch of a change after its merge, and never `dev`.
+
+### Issues & Labels
+
+- Title an issue with a plain descriptive sentence, never in the format of a commit, since an issue describes a problem or a request and a commit describes a change.
+- Title an issue `Gripper does not respond on UR5e realworld bringup`, for example, rather than `fix(ur5e): gripper does not respond`.
 - Report an issue of a platform or a device in its own repository, and an issue of the scripts, the images, or the CI in the core.
-- Write commit messages and pull request titles as [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
-- Submit changes through a pull request from a feature branch named `<type>/<slug>` after the Conventional Commit type, into the branch that the guide of the repository names, which is `dev` for the core and `main` for the website, the platforms, and the devices.
-- Describe the pull request with the sections of the template: Summary, Changes, Testing, Related, and Changelog.
-- Add a one-line entry under `## [Unreleased]` of `CHANGELOG.md` in a repository that keeps one, such as the core, and write `None` under Changelog in one that does not.
-- Use backticks for code identifiers, and no semicolons, en dashes, or em dashes, in issues and pull requests.
-- Report a security vulnerability privately, with **Report a vulnerability** in the **Security** tab of the repository, as [`SECURITY.md`](SECURITY.md) describes.
+- Categorize an issue with the labels of the repository rather than a prefix in its title, such as `bug`, `enhancement`, `documentation`, `question`, and `good first issue`.
+- Refer to an issue from the section Related of a pull request, with `Closes #N` for one that it resolves and `Refs #N` to link one without closing it.
+- Close an issue by hand once its pull request is merged into `dev`, since GitHub closes it by itself only from a pull request into the default branch, `main`.
 
+### GitHub Texts
+
+- Write every title, description, and comment of an issue, a pull request, or a milestone in the Writing Style of the Shared Conventions.
+- Use backticks for code, such as a file name, a command, an environment variable, a function, a ROS package, or a path, and never single quotes, which stay for the comments of Bash scripts and launch files.
+- Use no semicolon, en dash, or em dash, and write a comma, a colon, parentheses, or a new sentence instead.
+
+### Epic Milestones
+
+- Name a milestone as a long-lived epic, with a descriptive title that opens with a verb, such as `Port OpenRoSDE to ROS 2 on Ubuntu 26.04 LTS`, and never after the version of a release.
+- Link an issue, a pull request, or a release to the epic milestone that contains its work, where one exists, and leave the creation of a milestone to the maintainers.
+- Keep a milestone open until its epic is complete, whatever releases come out meanwhile.
+
+### Changelog & Versions
+
+- Keep `CHANGELOG.md`, in a repository that has one, in the format of [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and version releases with [Semantic Versioning](https://semver.org/).
+- Keep a section `## [Unreleased]` at the top of `CHANGELOG.md`, with the subsections `Added`, `Changed`, `Deprecated`, `Removed`, `Fixed`, and `Security`, leaving out the empty ones.
+- Add one line per pull request to the matching subsection of `[Unreleased]`, with the number of the pull request, such as `- Add the setups of extensions (#23).`.
+- Rename `[Unreleased]` to `[X.Y.Z] - YYYY-MM-DD` at a release, and open an empty `[Unreleased]` above it.
+- Leave history to the commits and the pull requests in a repository without a `CHANGELOG.md`.
+
+<!-- shared-workflow:end -->
+
+## 🔒 Security & Conduct
+
+Report a security vulnerability privately, with **Report a vulnerability** in the **Security** tab of the repository, as [`SECURITY.md`](SECURITY.md) describes.
 Everyone who takes part in the project follows the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## ⚖️ License of Contributions

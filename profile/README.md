@@ -26,7 +26,7 @@
   <a href="https://github.com/openrosde/openrosde">OpenRoSDE Repository</a> ·
   <a href="https://openrosde.org/docs/getting-started/quick-start">Quick Start</a> ·
   <a href="https://doi.org/10.1080/01691864.2022.2068353">Advanced Robotics Paper</a> ·
-  <a href="https://github.com/openrosde/openrosde/blob/main/CONTRIBUTING.md">Contributing Guide</a> ·
+  <a href="https://github.com/openrosde/openrosde/blob/dev/CONTRIBUTING.md">Contributing Guide</a> ·
   <a href="https://coarobo.com/">Coarobo GK</a>
 </p>
 
@@ -97,7 +97,7 @@ DOI: [10.1080/01691864.2022.2068353](https://doi.org/10.1080/01691864.2022.20683
 
 ## 🤝 Get Involved
 
-- Read the [contributing guide](https://github.com/openrosde/openrosde/blob/main/CONTRIBUTING.md), which also describes how to add a new robot platform.
+- Read the [contributing guide](https://github.com/openrosde/openrosde/blob/dev/CONTRIBUTING.md), which also describes how to add a new robot platform.
 - Report a problem in the repository concerned, such as the [issues of the core](https://github.com/openrosde/openrosde/issues).
 - Report a security vulnerability privately, as the [security policy](https://github.com/openrosde/.github/blob/main/SECURITY.md) describes.
 - Follow the [Code of Conduct](https://github.com/openrosde/.github/blob/main/CODE_OF_CONDUCT.md) in every space of the project.
