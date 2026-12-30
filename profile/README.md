@@ -57,14 +57,18 @@ Its robot, simulator, visualization, and behavior interfaces are primarily imple
 
 Each platform holds one robot as sold, with its public drivers, and is cloned into `extensions/` of the core.
 
-| Repository                                                                                      | Platforms                       | Robot                            | ROS                         |
-| ----------------------------------------------------------------------------------------------- | ------------------------------- | -------------------------------- | --------------------------- |
-| [**openrosde-platform-cobotta**](https://github.com/openrosde/openrosde-platform-cobotta)       | `cobotta`                       | Denso COBOTTA                    | ROS 1 Noetic                |
-| [**openrosde-platform-fetch**](https://github.com/openrosde/openrosde-platform-fetch)           | `fetch`                         | Fetch Robotics Fetch             | ROS 1 Noetic                |
-| [**openrosde-platform-hsr**](https://github.com/openrosde/openrosde-platform-hsr)               | `hsr`                           | Toyota HSR (Human Support Robot) | ROS 1 Noetic                |
-| [**openrosde-platform-sciurus17**](https://github.com/openrosde/openrosde-platform-sciurus17)   | `sciurus17`                     | RT Sciurus17                     | ROS 1 Noetic                |
-| [**openrosde-platform-turtlebot3**](https://github.com/openrosde/openrosde-platform-turtlebot3) | `turtlebot3`, `turtlebot3-ros2` | Robotis TurtleBot3 (Waffle Pi)   | ROS 1 Noetic, ROS 2 Lyrical |
-| [**openrosde-platform-ur5e**](https://github.com/openrosde/openrosde-platform-ur5e)             | `ur5e`                          | Universal Robots UR5e            | ROS 1 Noetic                |
+| Repository                                                                                        | Platforms                       | Robot                            | ROS                         |
+| ------------------------------------------------------------------------------------------------- | ------------------------------- | -------------------------------- | --------------------------- |
+| [**openrosde-platform-cobotta**](https://github.com/openrosde/openrosde-platform-cobotta)         | `cobotta`                       | Denso COBOTTA                    | ROS 1 Noetic                |
+| [**openrosde-platform-fetch**](https://github.com/openrosde/openrosde-platform-fetch)             | `fetch`                         | Fetch Robotics Fetch             | ROS 1 Noetic                |
+| [**openrosde-platform-hsr**](https://github.com/openrosde/openrosde-platform-hsr)                 | `hsr`                           | Toyota HSR (Human Support Robot) | ROS 1 Noetic                |
+| [**openrosde-platform-kachaka**](https://github.com/openrosde/openrosde-platform-kachaka)         | `kachaka-ros2`, in review       | Preferred Robotics Kachaka       | ROS 2 Lyrical               |
+| [**openrosde-platform-reachy-mini**](https://github.com/openrosde/openrosde-platform-reachy-mini) | `reachy-mini-ros2`, in review   | Pollen Robotics Reachy Mini      | ROS 2 Lyrical               |
+| [**openrosde-platform-sciurus17**](https://github.com/openrosde/openrosde-platform-sciurus17)     | `sciurus17`                     | RT Sciurus17                     | ROS 1 Noetic                |
+| [**openrosde-platform-turtlebot3**](https://github.com/openrosde/openrosde-platform-turtlebot3)   | `turtlebot3`, `turtlebot3-ros2` | Robotis TurtleBot3 (Waffle Pi)   | ROS 1 Noetic, ROS 2 Lyrical |
+| [**openrosde-platform-ur5e**](https://github.com/openrosde/openrosde-platform-ur5e)               | `ur5e`                          | Universal Robots UR5e            | ROS 1 Noetic                |
+
+The platforms in review need the branch of the core of the pull request [openrosde/openrosde#29](https://github.com/openrosde/openrosde/pull/29) until a release brings ROS 2 to them.
 
 ### Devices
 
@@ -72,9 +76,17 @@ Each device holds one upstream driver of hardware anyone can buy, with every mod
 
 | Repository                                                                                | Hardware                                                                   |
 | ----------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
-| [**openrosde-device-onrobot**](https://github.com/openrosde/openrosde-device-onrobot)     | The OnRobot RG and VG grippers                                             |
+| [**openrosde-device-onrobot**](https://github.com/openrosde/openrosde-device-onrobot)     | The OnRobot RG2 and RG6 grippers                                           |
 | [**openrosde-device-realsense**](https://github.com/openrosde/openrosde-device-realsense) | The RealSense cameras                                                      |
 | [**openrosde-device-spacenav**](https://github.com/openrosde/openrosde-device-spacenav)   | Every 3Dconnexion device that `spacenavd` supports, such as the SpaceMouse |
+
+### Adapters
+
+An adapter gives applications another interface to the robots that OpenRoSDE runs.
+
+| Repository                                                                                | Interface                                                 |
+| ----------------------------------------------------------------------------------------- | --------------------------------------------------------- |
+| [**openrois-adapter-rosbridge**](https://github.com/openrosde/openrois-adapter-rosbridge) | OpenRoIS over `rosbridge`, for robots on ROS 2, in review |
 
 ## 🚀 Quick Start
 
