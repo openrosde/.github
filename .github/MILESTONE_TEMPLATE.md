@@ -46,8 +46,8 @@ Example: A user picks ROS 1 or ROS 2 with the name of a setup, and the CI tests 
 
 <!--
 List the releases that delivered a part of this milestone, one per line, and add each one as it comes out, since the milestone stays open until all of it is done.
-Example: - v2.0.0 runs the TurtleBot3 on ROS 2 in simulation.
-Example: - v2.1.0 adds the UR5e.
+Example: - v4.0.0 runs the TurtleBot3 on ROS 2 in simulation.
+Example: - v4.1.0 adds the UR5e.
 -->
 
 ## 🔗 Related
