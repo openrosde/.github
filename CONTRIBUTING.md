@@ -15,7 +15,7 @@ This guide applies to every repository of [https://github.com/openrosde](https:/
 <!-- shared-workflow:start -->
 
 This workflow is the same in every repository of OpenRoSDE.
-This copy is complete, and it goes with the Shared Conventions that the `AGENTS.md` of every repository carries, for people and AI agents alike.
+This copy is complete, and it goes with the [Shared Conventions](https://github.com/openrosde/openrosde/blob/dev/AGENTS.md#shared-conventions) that the `AGENTS.md` of every repository carries, for people and AI agents alike.
 Its source is `CONTRIBUTING.md` of `openrosde/openrosde`, at https://github.com/openrosde/openrosde/blob/dev/CONTRIBUTING.md.
 The maintainers update every copy at once from that source, so propose a change there, and never edit a copy.
 Another section of this file, or the guide of a repository, can add to this workflow or name an exception, and then wins.
@@ -73,7 +73,7 @@ Another section of this file, or the guide of a repository, can add to this work
 
 ### GitHub Texts
 
-- Write every title, description, and comment of an issue, a pull request, or a milestone in the Writing Style of the Shared Conventions.
+- Write every title, description, and comment of an issue, a pull request, or a milestone in the [Writing Style](https://github.com/openrosde/openrosde/blob/dev/AGENTS.md#writing-style) of the [Shared Conventions](https://github.com/openrosde/openrosde/blob/dev/AGENTS.md#shared-conventions).
 - Use backticks for code, such as a file name, a command, an environment variable, a function, a ROS package, or a path, and never single quotes, which stay for the comments of Bash scripts and launch files.
 - Use no semicolon, en dash, or em dash, and write a comma, a colon, parentheses, or a new sentence instead.
 
