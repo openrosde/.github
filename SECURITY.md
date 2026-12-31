@@ -23,7 +23,7 @@ A vulnerability of an upstream package that the images bundle, such as ROS, Gaze
 ## 🤖 Robots & Safety
 
 The CI of the core never moves a real robot.
-It runs every check in a container disconnected from every network, and `gitlab-ci/check-no-motion.bash` fails on any command that could start a motion, as the [Extensions](https://openrosde.org/docs/guides/extensions#-testing-an-extension) guide describes.
+It runs every check in a container disconnected from every network, and `ci/check-no-motion.bash` fails on any command that could start a motion, as the [Extensions](https://openrosde.org/docs/guides/extensions#-testing-an-extension) guide describes.
 A way around these checks, or anything else that could make a robot move unexpectedly, is a security issue, so please report it privately as well.
 
 ## 🔑 Secrets
